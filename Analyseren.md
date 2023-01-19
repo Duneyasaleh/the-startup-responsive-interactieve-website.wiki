@@ -25,7 +25,7 @@ De opdracht is dat we de huidige website van kennisorganisatie Vilans is toe aan
 •	Donderdag 26 januari volgt een presentatie en oplevering van de prototype en het Figma design.
 ### Techniche specificatie:
 De bouw van een werkend prototype in 
-•	HTML
-•	CSS en Javascript. 
+-	HTML
+-	CSS en Javascript. 
 ### Planning: 
 elke week volgt een feedbackronde en de deadline is 26 januari 
