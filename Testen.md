@@ -1,11 +1,11 @@
-Testen doe ik t bijna bij elke fase van de development-lifecycle.
+# Testen doe ik t bijna bij elke fase van de development-lifecycle.
 - Ik heb mijn debriefing getest met de opdrachtgever en mijn team 
 - Schetsen testen met klasgenoten en docenten en kijken wat haalbaar en wat kan anders.
 - Code review met klasgenoten en docenten 
 - En uiteindelijk je hele project testen met je opdrachtgever en verwacht een feedback 
 
 
-##code review 
+## code review 
 
 Met de code review met krijn, dat was na 1 week van de ontvangen van de opdracht, 
 Die tijd had ik alleen maar html en wat css.
