@@ -1,1 +1,2 @@
-a
+Bouwen is je schetsen en je visuele ontwerpen bouwen met code ( html, css, js )
+Ik heb deze keer geen PHP gebruikt in mijn code ik ben zo trots hihi, ik had veel tijd besteden aan mijn html, want ik wil echt leren hoe ik kan een netter code schrijven 
