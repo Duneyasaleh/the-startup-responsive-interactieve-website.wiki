@@ -1,4 +1,4 @@
-# Testen doe ik t bijna bij elke fase van de development-lifecycle.
+# Testen doe ik het bijna bij elke fase van de development-lifecycle.
 - Ik heb mijn debriefing getest met de opdrachtgever en mijn team 
 - Schetsen testen met klasgenoten en docenten en kijken wat haalbaar en wat kan anders.
 - Code review met klasgenoten en docenten 
