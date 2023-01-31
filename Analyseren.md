@@ -7,7 +7,7 @@
 
 * Contacten via:
 * [dwayne@bikkelhart.com](mailto:dwayne@bikkelhart.com)
-* +31 (0)6-34322313
+* +31 (0)
 * https://www.bikkelhart.com/
 
 ### Bikkelhart?
